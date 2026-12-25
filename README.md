@@ -2,7 +2,7 @@
 
 **`Desenvolvedor`**
 
-Me chamo Thiago Athanasio, tenho 20 anos e sou natural do Rio de Janeiro. Sou Graduando em Ciência da Computação pelo Centro Federal de Educação Tecnológica Celso Suckow da Fonseca.
+Me chamo Thiago Athanasio, tenho 21 anos e sou natural do Rio de Janeiro. Sou Graduando em Ciência da Computação pelo Centro Federal de Educação Tecnológica Celso Suckow da Fonseca.
 
 Estou sempre em busca de aprimorar minhas habilidades técnicas e analíticas. Tenho interesse em tecnologia, análise de dados e resolução de problemas, explorando maneiras inovadoras de aplicar esses conhecimentos para gerar soluções eficientes.
 
